@@ -1,5 +1,5 @@
 // Збільшуйте номер версії після кожного оновлення файлів, щоб старий кеш очистився
-const CACHE = 'bank-v1';
+const CACHE = 'bank-v5';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
